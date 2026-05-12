@@ -1,4 +1,4 @@
-#  
+#  sol's rng Script professional offers the most advanced sol's rng Script, with fly and auto-upgrade. Perfect for dominating any match.
 
 
 
